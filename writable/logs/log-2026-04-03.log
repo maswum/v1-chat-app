@@ -1,0 +1,152 @@
+CRITICAL - 2026-04-03 19:37:00 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat/messages]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:03 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat/messages]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:04 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat/messages]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:06 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:07 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:08 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat/messages]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:10 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:10 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: POST, Route: chat/update-status]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:44 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: chat]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:37:49 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:38:04 --> ErrorException: date_default_timezone_set(): Timezone ID 'SST' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'SST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('SST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:38:39 --> ErrorException: date_default_timezone_set(): Timezone ID 'PHT' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PHT\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PHT')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:03 --> ErrorException: date_default_timezone_set(): Timezone ID 'PHT' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PHT\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PHT')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:04 --> ErrorException: date_default_timezone_set(): Timezone ID 'PHT' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PHT\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PHT')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:05 --> ErrorException: date_default_timezone_set(): Timezone ID 'PHT' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PHT\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PHT')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:05 --> ErrorException: date_default_timezone_set(): Timezone ID 'PHT' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PHT\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PHT')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:05 --> ErrorException: date_default_timezone_set(): Timezone ID 'PHT' is invalid
+[Method: GET, Route: /]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PHT\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PHT')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:28 --> ErrorException: date_default_timezone_set(): Timezone ID 'PST' is invalid
+[Method: POST, Route: chat/update-status]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-03 19:39:28 --> ErrorException: date_default_timezone_set(): Timezone ID 'PST' is invalid
+[Method: GET, Route: chat]
+in SYSTEMPATH\CodeIgniter.php on line 192.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8, 'date_default_timezone_set(): Timezone ID \'PST\' is invalid', 'D:\\projects\\chat-app\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php', 192)
+ 2 SYSTEMPATH\CodeIgniter.php(192): date_default_timezone_set('PST')
+ 3 SYSTEMPATH\Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 4 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 5 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
